@@ -101,7 +101,7 @@ src/main/java/com/share/[模块名]/
 
 ### 配置文件
 - 所有微服务使用 `bootstrap.yml` 作为配置文件
-- 配置中心地址默认：127.0.0.1:8848（Nacos）
+- 配置中心地址默认：192.168.70.100:8848（Nacos）
 - 使用共享配置模式：application-${spring.profiles.active}.yml
 
 ### 数据库配置
