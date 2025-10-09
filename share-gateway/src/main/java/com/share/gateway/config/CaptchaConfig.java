@@ -15,6 +15,7 @@ import static com.google.code.kaptcha.Constants.*;
 @Configuration
 public class CaptchaConfig
 {
+    // 验证码生成
     @Bean(name = "captchaProducer")
     public DefaultKaptcha getKaptchaBean()
     {
